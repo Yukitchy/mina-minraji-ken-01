@@ -115,6 +115,37 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 .ep{display:block;background:var(--paper);border:1.5px solid var(--navy);border-radius:9px;padding:10px 12px;text-decoration:none;color:var(--ink);font-size:13.5px;line-height:1.55;box-shadow:3px 3px 0 #14273c22}
 .ep b{display:block;font:700 12px/1.4 var(--f-mono);color:var(--red-ink);margin-bottom:3px}
 .foot{font-size:12px;color:var(--sub)}
+
+/* 増補: 写真とSNS */
+.pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px;margin:4px 16px 12px}
+.pics figure{margin:0}
+.pics img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.pics figcaption{font-size:12px;line-height:1.55;color:var(--sub);margin-top:4px}
+.pics figcaption a{font-weight:700;white-space:nowrap}
+.card .src{line-height:1.9}
+.prof{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:center}
+.prof img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:2px solid var(--navy)}
+.prof p{margin:0;font-size:13px;color:var(--sub)}
+.prof b{display:block;font-size:17px;color:var(--ink)}
+.car{position:relative}
+.car-track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:2px 2px 6px;scrollbar-width:none;overscroll-behavior-x:contain}
+.car-track::-webkit-scrollbar{display:none}
+.post{flex:0 0 min(86%,520px);scroll-snap-align:start;background:var(--paper);border:1.5px solid var(--navy);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.post .ph{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.post .ph img{width:36px;height:36px;border-radius:50%;object-fit:cover}
+.post .ph b{display:block;font-size:14px;line-height:1.4;word-break:keep-all}
+.post .ph span{font:500 12px/1.4 var(--f-mono);color:var(--sub)}
+.post .ph .pf{margin-left:auto;flex-shrink:0;white-space:nowrap;font:700 11px/1 var(--f-mono);letter-spacing:.08em;background:var(--navy);color:#fff;padding:5px 7px;border-radius:4px}
+.post .pimg{width:100%;aspect-ratio:4/3;object-fit:contain;background:#EAECF2}
+.post .tx{margin:0;padding:12px 14px;font-size:14px;line-height:1.75;white-space:pre-line;flex:1}
+.post .go{padding:0 14px 14px;font-size:13px;font-weight:700}
+.car-nav{display:flex;align-items:center;gap:12px;margin-top:10px}
+.car-nav button{width:44px;height:44px;border-radius:50%;border:2px solid var(--navy);background:var(--paper);color:var(--navy);font:700 18px/1 var(--f-mono);cursor:pointer}
+.car-nav button:hover{background:var(--navy);color:#fff}
+.car-nav button:disabled{opacity:.3;cursor:default;background:var(--paper);color:var(--navy)}
+.car-nav button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.car-count{font:700 13px/1 var(--f-mono);color:var(--sub);font-variant-numeric:tabular-nums}
+.car-hint{font-size:12px;color:var(--sub);margin-left:auto}
 </style>
 </head>
 <body>
@@ -129,7 +160,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
     <div class="lamp"><i class="dot"></i><b>ON AIR</b><span>12/7</span></div>
     <h1>みんらじ <em>Kenさん回</em> ネタ帳</h1>
     <div class="who">
-      <span class="chip"><span class="ini">K</span>Kenさん（ゲスト）</span>
+      <span class="chip"><img src="img/face_ken.jpg" alt="">Kenさん（ゲスト）</span>
       <span class="chip"><img src="img/face_tetsuro.jpg" alt="">てつろー</span>
       <span class="chip"><img src="img/face_yuuki.jpg" alt="">ユウキ</span>
     </div>
@@ -152,7 +183,8 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
         <li>前回の収録（2025年6月）から1年半。古民家と民泊で、いちばん変わったことは何ですか？</li>
         <li>ブライアンにお札を渡したあと、Airbnbとのつながりで何か続きはありましたか？</li>
       </ol>
-      <p class="src">材料: <a href="https://bunko.yuukipodcast.com/minpaku/ep103/" target="_blank" rel="noopener">#103 読み物</a></p>
+      <div class="pics"><figure><img src="img/p_tsukimi_1.jpg" alt="みんなの古民家の庭に集まるホストたち" loading="lazy"><figcaption>2026-09-25 古民家の庭でお月見ミートアップ（36名） <a href="https://tamahomehost.com/2026/10/13/%e3%81%8a%e6%9c%88%e8%a6%8b%ef%bc%86%e3%81%bf%e3%81%a9%e3%82%8a%e3%81%ae%e3%82%86%e3%81%b3airbnb%e3%82%b3%e3%83%9f%e3%83%a5%e3%83%8b%e3%83%86%e3%82%a3%e5%9f%ba%e9%87%91%e8%aa%8d%e5%ae%9a%e3%81%8a/" target="_blank" rel="noopener">出典</a></figcaption></figure></div>
+      <p class="src">材料: <a href="https://bunko.yuukipodcast.com/minpaku/ep103/" target="_blank" rel="noopener">#103 読み物</a> ／ <a href="https://tamahomehost.com/2026/10/13/%e3%81%8a%e6%9c%88%e8%a6%8b%ef%bc%86%e3%81%bf%e3%81%a9%e3%82%8a%e3%81%ae%e3%82%86%e3%81%b3airbnb%e3%82%b3%e3%83%9f%e3%83%a5%e3%83%8b%e3%83%86%e3%82%a3%e5%9f%ba%e9%87%91%e8%aa%8d%e5%ae%9a%e3%81%8a/" target="_blank" rel="noopener">お月見ミートアップの報告（Kenさん執筆・10/13）</a></p>
     </article>
 
     <article class="card">
@@ -166,7 +198,8 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
         <li>セミナーで毎回のように出る質問はありますか？</li>
         <li>次の開催予定と、申し込み方法を教えてください。<span class="follow">12月以降の日程はこちらで確認できていない。番組の最後で告知をお願いする</span></li>
       </ol>
-      <p class="src">材料: <a href="https://tamahomehost.com/2026/06/19/%e3%80%90%e6%b0%91%e6%b3%8a%e9%81%93%e5%a0%b4%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e8%ac%9b%e5%ba%a7%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85%e3%80%91/" target="_blank" rel="noopener">団体サイトの告知</a> ／ <a href="https://minpaku-kojo.or.jp/" target="_blank" rel="noopener">民泊向上委員会</a></p>
+      <div class="pics"><figure><img src="img/p_dojo_0928.jpg" alt="民泊道場 修行編のチラシ" loading="lazy"><figcaption>民泊道場 修行編（2026-07-11・12）のチラシ <a href="https://tamahomehost.com/2026/06/19/%e3%80%90%e6%b0%91%e6%b3%8a%e9%81%93%e5%a0%b4%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e8%ac%9b%e5%ba%a7%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85%e3%80%91/" target="_blank" rel="noopener">出典</a></figcaption></figure><figure><img src="img/p_tsukimi_2.jpg" alt="Airbnbとは？のスライドの前で話す様子" loading="lazy"><figcaption>ミートアップで「そもそもエアビーって何？」を説明 <a href="https://tamahomehost.com/2026/10/13/%e3%81%8a%e6%9c%88%e8%a6%8b%ef%bc%86%e3%81%bf%e3%81%a9%e3%82%8a%e3%81%ae%e3%82%86%e3%81%b3airbnb%e3%82%b3%e3%83%9f%e3%83%a5%e3%83%8b%e3%83%86%e3%82%a3%e5%9f%ba%e9%87%91%e8%aa%8d%e5%ae%9a%e3%81%8a/" target="_blank" rel="noopener">出典</a></figcaption></figure></div>
+      <p class="src">材料: <a href="https://tamahomehost.com/2026/06/19/%e3%80%90%e6%b0%91%e6%b3%8a%e9%81%93%e5%a0%b4%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e8%ac%9b%e5%ba%a7%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85%e3%80%91/" target="_blank" rel="noopener">団体サイトの告知</a> ／ <a href="https://minpaku-kojo.or.jp/" target="_blank" rel="noopener">民泊向上委員会</a> ／ <a href="https://minpaku-kojo.or.jp/minpakudoujo-online-2026011/" target="_blank" rel="noopener">入門編の案内</a> ／ <a href="https://minpaku-kojo.or.jp/minpakudoujo-online/" target="_blank" rel="noopener">修行編の案内</a></p>
     </article>
 
     <article class="card">
@@ -181,7 +214,8 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
         <li>多摩にはホテルがない駅も多い、という話。実際にどんなゲストが泊まりに来ていますか？</li>
         <li>条例の中身が決まるまでの間に、多摩のホストがやっておくべきことは？</li>
       </ol>
-      <p class="src">材料: <a href="https://tamahomehost.com/2026/12/05/%e6%9d%b1%e4%ba%ac%e9%83%bd%e3%81%8c%e5%a4%9a%e6%91%a9%e5%9c%b0%e5%9f%9f%e3%81%ae%e6%b0%91%e6%b3%8a%e8%a6%8f%e5%88%b6%e3%82%92%e6%a4%9c%e8%a8%8e%e3%81%b8%e3%80%822019%e3%80%9c2026%e5%b9%b4%e3%81%ae/" target="_blank" rel="noopener">Kenさんのブログ（12/5）</a>・下の数字表</p>
+      <div class="pics"><figure><img src="img/p_farm18.jpg" alt="国立の田んぼでのBBQミートアップ" loading="lazy"><figcaption>2025-08-21 国立の田んぼでBBQ。多摩の広域観光を話した会 <a href="https://tamahomehost.com/2025/09/13/%e5%9b%bd%e7%ab%8b%e3%81%ae%e7%94%b0%e3%82%93%e3%81%bc%e3%81%a7bbq%e6%9a%91%e6%b0%97%e6%89%95%e3%81%84%e3%80%9c%e7%b6%9a%e3%83%bb%e5%a4%9a%e6%91%a9%e3%81%ae%e5%ba%83%e5%9f%9f%e8%a6%b3%e5%85%89/" target="_blank" rel="noopener">出典</a></figcaption></figure></div>
+      <p class="src">材料: <a href="https://tamahomehost.com/2026/12/05/%e6%9d%b1%e4%ba%ac%e9%83%bd%e3%81%8c%e5%a4%9a%e6%91%a9%e5%9c%b0%e5%9f%9f%e3%81%ae%e6%b0%91%e6%b3%8a%e8%a6%8f%e5%88%b6%e3%82%92%e6%a4%9c%e8%a8%8e%e3%81%b8%e3%80%822019%e3%80%9c2026%e5%b9%b4%e3%81%ae/" target="_blank" rel="noopener">Kenさんのブログ（12/5）</a>・下の数字表<br>報道: <a href="https://www.tokyo-np.co.jp/article/531750" target="_blank" rel="noopener">東京新聞（11/30）</a> ／ <a href="https://www.tokyo-np.co.jp/article/531965" target="_blank" rel="noopener">東京新聞・都議会で知事表明（12/1）</a> ／ <a href="https://www.daily.co.jp/society/main/2026/11/30/0021090236.shtml" target="_blank" rel="noopener">デイリースポーツ</a> ／ <a href="https://news.ksb.co.jp/ann/article/17097335" target="_blank" rel="noopener">テレ朝系（KSB）</a></p>
     </article>
 
     <article class="card">
@@ -194,7 +228,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
         <li>京都の常駐義務化（#150）のように、既存の物件にもさかのぼって適用される規制が多摩にも来ると思いますか？</li>
         <li>規制が始まる前に駆け込みで申請する動き（#148で話題）を、どう見ていますか？</li>
       </ol>
-      <p class="src">関連回: #112・#116・#142・#148・#150（下に一覧）</p>
+      <p class="src">関連回: #112・#116・#142・#148・#150（下に一覧）<br>区の条例: <a href="https://www.city.edogawa.tokyo.jp/e055/kenko/eisei/kankyo/oshirase/2026minpaku.html" target="_blank" rel="noopener">江戸川区（2026-07施行）</a> ／ <a href="https://www.city.toshima.lg.jp/documents/53829/gaiyou1.pdf" target="_blank" rel="noopener">豊島区の条例概要（PDF）</a></p>
     </article>
 
     <article class="card">
@@ -207,7 +241,8 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
         <li>行政と話すときに、個人のホストがやりがちな失敗は？</li>
         <li>「民泊は社会インフラ」（#103）という見せ方は、規制の議論でも通じますか？</li>
       </ol>
-      <p class="src">材料: <a href="https://bunko.yuukipodcast.com/minpaku/ep71/" target="_blank" rel="noopener">#71 読み物</a></p>
+      <div class="pics"><figure><img src="img/p_soukai_0306.jpg" alt="古民家の土間で総会の日に撮った写真" loading="lazy"><figcaption>2026-05-21 東京多摩民泊コミュニティ第四回総会（古民家の土間） <a href="https://tamahomehost.com/2026/05/27/%e3%80%90%e9%96%8b%e5%82%ac%e5%a0%b1%e5%91%8a%e3%80%91%e6%9d%b1%e4%ba%ac%e5%a4%9a%e6%91%a9%e6%b0%91%e6%b3%8a%e3%82%b3%e3%83%9f%e3%83%a5%e3%83%8b%e3%83%86%e3%82%a3-%e7%ac%ac%e5%9b%9b%e5%9b%9e%e7%b7%8f/" target="_blank" rel="noopener">出典</a></figcaption></figure></div>
+      <p class="src">材料: <a href="https://bunko.yuukipodcast.com/minpaku/ep71/" target="_blank" rel="noopener">#71 読み物</a> ／ <a href="https://tamahomehost.com/2026/05/27/%e3%80%90%e9%96%8b%e5%82%ac%e5%a0%b1%e5%91%8a%e3%80%91%e6%9d%b1%e4%ba%ac%e5%a4%9a%e6%91%a9%e6%b0%91%e6%b3%8a%e3%82%b3%e3%83%9f%e3%83%a5%e3%83%8b%e3%83%86%e3%82%a3-%e7%ac%ac%e5%9b%9b%e5%9b%9e%e7%b7%8f/" target="_blank" rel="noopener">第四回総会の報告（ロビー活動に備えた団体づくり）</a></p>
     </article>
 
     <article class="card">
@@ -220,7 +255,8 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
         <li>シェアキッチンを始めた理由と、どんな人が使っていますか？</li>
         <li>茅葺き屋根の維持（葺き替えは最低1000万円・20〜30年に1回 #69）は、民泊の収入でまかなえる話になってきましたか？</li>
       </ol>
-      <p class="src">材料: <a href="https://www.minna-no-kominka.jp/" target="_blank" rel="noopener">みんなの古民家</a> ／ <a href="https://morinooto.jp/2025/04/15/minnanokominka/" target="_blank" rel="noopener">森ノオトの記事</a></p>
+      <div class="pics"><figure><img src="img/p_mori_04_doma.jpg" alt="土間とかまど" loading="lazy"><figcaption>土間のかまど。茅葺きのために煙を絶やさない <a href="https://morinooto.jp/2025/04/15/minnanokominka/" target="_blank" rel="noopener">出典</a></figcaption></figure><figure><img src="img/p_mori_08_hanare.jpg" alt="古民家ハナレの外観" loading="lazy"><figcaption>民泊とシェアキッチンが入る「古民家ハナレ」 <a href="https://morinooto.jp/2025/04/15/minnanokominka/" target="_blank" rel="noopener">出典</a></figcaption></figure><figure><img src="img/p_mori_09_kitchen.jpg" alt="ハナレのシェアキッチン" loading="lazy"><figcaption>会員制のシェアキッチン <a href="https://morinooto.jp/2025/04/15/minnanokominka/" target="_blank" rel="noopener">出典</a></figcaption></figure></div>
+      <p class="src">材料: <a href="https://www.minna-no-kominka.jp/" target="_blank" rel="noopener">みんなの古民家</a> ／ <a href="https://morinooto.jp/2025/04/15/minnanokominka/" target="_blank" rel="noopener">森ノオトの記事</a> ／ <a href="https://www.instagram.com/minna_no_kominka2/" target="_blank" rel="noopener">古民家のInstagram</a> ／ <a href="https://www.facebook.com/JapaneseTraditionalHouse/" target="_blank" rel="noopener">古民家のFacebook</a></p>
     </article>
 
     <article class="card">
@@ -234,6 +270,82 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
     </article>
 
   </div>
+</section>
+
+<section class="sec">
+  <div class="sec-h"><span class="kicker">POSTS</span><h2>Kenさんの最近の発信</h2>
+    <p>1件ずつ読めます。PCは下の矢印ボタン（または←→キー）、スマホは横スワイプで送ります。各投稿から元のページへ飛べます。X・Facebookは本人、Instagramは「みんなの古民家」のアカウント。2026-12-06夜に取得。</p></div>
+  <!--CAR-->
+  <div class="car" aria-roledescription="カルーセル" aria-label="KenさんのSNS投稿">
+    <div class="car-track" tabindex="0">
+    <article class="post" aria-roledescription="スライド" aria-label="1 / 12">
+      <div class="ph"><img src="img/face_ken.jpg" alt=""><div><b>Ken @ishi0915</b><span>2026-12-06</span></div><span class="pf">X</span></div>
+      <img class="pimg" src="img/sns_00.jpg" alt="" loading="lazy"><p class="tx">民泊の部屋に設置してる高機能エアコン。フィルターの自動清掃機能も限界があるようです。 取り外しにずいぶんと時間がかかりました。。 #民泊清掃</p>
+      <a class="go" href="https://x.com/ishi0915/status/2129466317044678821" target="_blank" rel="noopener">元の投稿を開く →</a>
+    </article><article class="post" aria-roledescription="スライド" aria-label="2 / 12">
+      <div class="ph"><img src="img/face_ken.jpg" alt=""><div><b>Ken @ishi0915</b><span>2026-12-05</span></div><span class="pf">X</span></div>
+      <p class="tx">東京多摩地域で民泊規制の検討が始まるようですが、データをまとめました。そして現場からの声です。 必ず最後まで読んでね！</p>
+      <a class="go" href="https://x.com/ishi0915/status/2129100300627976476" target="_blank" rel="noopener">元の投稿を開く →</a>
+    </article><article class="post" aria-roledescription="スライド" aria-label="3 / 12">
+      <div class="ph"><img src="img/face_ken.jpg" alt=""><div><b>Ken @ishi0915</b><span>2026-12-05</span></div><span class="pf">X</span></div>
+      <p class="tx">民泊運営TIPS リスティングは「デジタルチラシ」。 作って終わりにせず、月1回はメンテナンスを。設備をやめたら説明文も直す、空室の部屋は見せ方を変える。稼働が順調な時ほど、この作業が効いてきます。 #Airbnb #民泊</p>
+      <a class="go" href="https://x.com/ishi0915/status/2129052869135614072" target="_blank" rel="noopener">元の投稿を開く →</a>
+    </article><article class="post" aria-roledescription="スライド" aria-label="4 / 12">
+      <div class="ph"><img src="img/face_ken.jpg" alt=""><div><b>Ken Ishikawa</b><span>2026-12-02</span></div><span class="pf">FACEBOOK</span></div>
+      <p class="tx">こんにちは。セミナーのお知らせです 12月6日（日）20:00〜21:00、オンライン開催の「民泊道場 入門編」で講師を務めます。参加費は無料です。 テーマは、民泊を始める前に知っておきたい2本柱。 ・許認可のポイント（行政書士・渡部隆太さん） ・民泊運営の基本（Airbnbスーパーホストアンバサダー Ken） 私のパートでは、始める前に整理しておきたい「3つの質問」— 副業か専業か、同居型か不在型か、賃貸か所有か — から、開業までの流れをお話しします。 私自身、2014年に「2年間空いていた親のアパートの部屋」から民泊を始めました。…</p>
+      <a class="go" href="https://www.facebook.com/ken.ishikawa.9/posts/pfbid02XpZS1mutP6JyrqFtyF8agn7yKsVqq2nPTozYN6ffoAj1C31tgWsgadt71xrKipVQl" target="_blank" rel="noopener">元の投稿を開く →</a>
+    </article><article class="post" aria-roledescription="スライド" aria-label="5 / 12">
+      <div class="ph"><img src="img/face_ken.jpg" alt=""><div><b>Ken @ishi0915</b><span>2026-12-01</span></div><span class="pf">X</span></div>
+      <p class="tx">民泊ホスト歴12年、AirbnbスーパーホストアンバサダーのKenです。セミナーでは「民泊運営のリアル」をお話ししています。これから、運営を支える「4つの柱」や現場の実例を、少しずつ発信していきます。民泊を始めたい方のヒントになれば嬉しいです。 #民泊 #Airbnb #スーパーホスト</p>
+      <a class="go" href="https://x.com/ishi0915/status/2127915014791286941" target="_blank" rel="noopener">元の投稿を開く →</a>
+    </article><article class="post" aria-roledescription="スライド" aria-label="6 / 12">
+      <div class="ph"><img src="img/face_ken.jpg" alt=""><div><b>Ken @ishi0915</b><span>2026-11-30</span></div><span class="pf">X</span></div>
+      <img class="pimg" src="img/sns_05.jpg" alt="" loading="lazy"><p class="tx">こんにちは。12月6日（日）に民泊道場入門講座が開催されます。 私からは、どうやってAirbnbホストになったのか、その原点のお話をします。 これから民泊を始めたい方はもちろん、改めて基礎を学び直したい方もぜひご参加ください。 ▼講座詳細・参加申込み</p>
+      <a class="go" href="https://x.com/ishi0915/status/2127259661816750535" target="_blank" rel="noopener">元の投稿を開く →</a>
+    </article><article class="post" aria-roledescription="スライド" aria-label="7 / 12">
+      <div class="ph"><img src="img/face_ken.jpg" alt=""><div><b>みんなの古民家 @minna_no_kominka2</b><span>2026-11-28</span></div><span class="pf">INSTAGRAM</span></div>
+      <p class="tx">こんにちは。昨日、みんなの古民家マルシェを開催しました。初めての一日開催でお客さん来てくれるかなとか、朝にやむはずだった雨がなかなかやまなくて不安が募りましたが、10時を過ぎたら赤ちゃんを連れたファミリーが次々とやってきて、「あぁ、もう大丈夫だ」と思いました😊 スタッフの皆さんがあちこちでたくさん声をかけてくれたようで、嬉しい声がたくさん聞こえてきました。…これからも皆さんのお支えに感謝しつつ、みんなの古民家と言う場を作っていきたいと思います。 #みんなの古民家 #マルシェ #町田 #やまんば汁</p>
+      <a class="go" href="https://www.instagram.com/minna_no_kominka2/p/DgUDiPBGJ0R/" target="_blank" rel="noopener">元の投稿を開く →</a>
+    </article><article class="post" aria-roledescription="スライド" aria-label="8 / 12">
+      <div class="ph"><img src="img/face_ken.jpg" alt=""><div><b>みんなの古民家 @minna_no_kominka2</b><span>2026-11-24</span></div><span class="pf">INSTAGRAM</span></div>
+      <img class="pimg" src="img/sns_07.jpg" alt="" loading="lazy"><p class="tx">先日、母校の小学校で、みんなの古民家についてお話する機会をいただきました。 お相手は小学6年生。地域との交流から自分たちのできることを考えるのがテーマとのことでした。 多分、答えはないと思うんですよね。むしろないほうが良いと思います。自分の中でちょっとした気づきがあればそれで十分です。感受性だけは大事にしていって欲しいと切に思います。 #みんなの古民家</p>
+      <a class="go" href="https://www.instagram.com/minna_no_kominka2/p/DgHsUhBB_ft/" target="_blank" rel="noopener">元の投稿を開く →</a>
+    </article><article class="post" aria-roledescription="スライド" aria-label="9 / 12">
+      <div class="ph"><img src="img/face_ken.jpg" alt=""><div><b>みんなの古民家 @minna_no_kominka2</b><span>2026-11-21</span></div><span class="pf">INSTAGRAM</span></div>
+      <img class="pimg" src="img/sns_08.jpg" alt="" loading="lazy"><p class="tx">来週28日(土)のマルシェで販売する古代米ミックスの準備。混ぜ始めのマーブルがなんとも美しいのです。 今回は限定30個ですので、購入希望の方は当日お早めにお越しください。 #みんなの古民家 #古代米 #マルシェ</p>
+      <a class="go" href="https://www.instagram.com/minna_no_kominka2/p/DgB5sP2GPE0/" target="_blank" rel="noopener">元の投稿を開く →</a>
+    </article><article class="post" aria-roledescription="スライド" aria-label="10 / 12">
+      <div class="ph"><img src="img/face_ken.jpg" alt=""><div><b>みんなの古民家 @minna_no_kominka2</b><span>2026-11-20</span></div><span class="pf">INSTAGRAM</span></div>
+      <p class="tx">昨日は、古民家里山巡りと家庭料理体験で、中国上海から3名のゲストさんがご参加下さいました。 天気が良かったので、裏山の頂上と能ヶ谷神社⛩️に行きました。 大山からの稜線がとても綺麗で、水神様と繋がっているお話もしました。…おにぎり🍙の体験は、今回も楽しくできました。…古代米をお土産で差し上げたので、是非ご自宅でも挑戦してほしいと思います。… #みんなの古民家 #airbnbexperience #家庭料理 #古民家 #茅葺</p>
+      <a class="go" href="https://www.instagram.com/minna_no_kominka2/p/Df9W3zpGP7S/" target="_blank" rel="noopener">元の投稿を開く →</a>
+    </article><article class="post" aria-roledescription="スライド" aria-label="11 / 12">
+      <div class="ph"><img src="img/face_ken.jpg" alt=""><div><b>Ken Ishikawa</b><span>2026-11-03</span></div><span class="pf">FACEBOOK</span></div>
+      <p class="tx">10月28日、タイのバンコクで開かれた「APAC スーパーホスト・アンバサダーサミット」に参加してきました。 アジア太平洋地域の9カ国からAirbnbのスーパーホストアンバサダー45名が集まり、民泊の運営、アンバサダーとしての活動について、情報共有や意見交換をしてきました。 何よりも驚いたのは、アジアの多様性。自国のお菓子を持参することになってましたが、テーブルに集まったのは、イッツアスモールワールドの世界。…</p>
+      <a class="go" href="https://www.facebook.com/ken.ishikawa.9/posts/pfbid02HKXqbo4PAaVnVfE4dCfURhsonprbbUgyMajP5VXMneVXTTNs48i62LY75Zwh47Fwl" target="_blank" rel="noopener">元の投稿を開く →</a>
+    </article><article class="post" aria-roledescription="スライド" aria-label="12 / 12">
+      <div class="ph"><img src="img/face_ken.jpg" alt=""><div><b>Ken Ishikawa</b><span>2026-10-31</span></div><span class="pf">FACEBOOK</span></div>
+      <p class="tx">こんにちは。 これから民泊を始める方から一番よくある質問。 「何から手をつけていいのかわからない」 そんな方向けに無料で開催している講座があります。 ① 民泊道場〜入門編〜 開業に必要な許認可から運営に必要なノウハウまで1時間でさくっとお話しします。 11月7日（土）20時〜 担当:渡部氏 &amp; Kiyo氏 11月29日（日）20時〜 担当:渡部氏 &amp; Kiyo氏 12月6日（日）20時〜 担当:渡部氏 &amp; Ken ＊私は12/6の回に担当します。 ② 民泊道場〜修行編〜 in 福岡（対面型） 許認可申請からリスティングページの作成まで６時間で習得の集中実践講座です。 2026年11月14日（土）博多市内…</p>
+      <a class="go" href="https://www.facebook.com/ken.ishikawa.9" target="_blank" rel="noopener">元の投稿を開く →</a>
+    </article>
+    </div>
+    <div class="car-nav">
+      <button type="button" class="prev" aria-label="前の投稿">←</button>
+      <button type="button" class="next" aria-label="次の投稿">→</button>
+      <span class="car-count">1 / 12</span>
+      <span class="car-hint">スマホは横にスワイプ</span>
+    </div>
+  </div>
+<script>
+(()=>{const c=document.querySelector('.car'),t=c.querySelector('.car-track'),s=[...t.children],
+p=c.querySelector('.prev'),n=c.querySelector('.next'),o=c.querySelector('.car-count');
+const cur=()=>{let b=0,d=1e9;s.forEach((x,i)=>{const v=Math.abs(x.offsetLeft-t.offsetLeft-t.scrollLeft);if(v<d){d=v;b=i}});return b};
+const up=()=>{const i=cur(),end=t.scrollLeft+t.clientWidth>=t.scrollWidth-4;o.textContent=(end?s.length:i+1)+' / '+s.length;p.disabled=i===0;n.disabled=end};
+const go=k=>t.scrollTo({left:s[Math.max(0,Math.min(s.length-1,cur()+k))].offsetLeft-t.offsetLeft});
+p.onclick=()=>go(-1);n.onclick=()=>go(1);
+t.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight'){ev.preventDefault();go(1)}if(ev.key==='ArrowLeft'){ev.preventDefault();go(-1)}});
+t.addEventListener('scroll',()=>requestAnimationFrame(up),{passive:true});up();})();
+</script>
+<!--/CAR-->
 </section>
 
 <section class="sec">
@@ -255,6 +367,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 
 <section class="sec">
   <div class="sec-h"><span class="kicker">PROFILE</span><h2>Kenさんについて分かっていること</h2></div>
+  <div class="prof"><img src="img/face_ken.jpg" alt="Kenさん"><p><b>Kenさん</b>写真はご本人のFacebook・Instagramのプロフィール写真</p></div>
   <div class="rows">
     <div class="row"><div class="k">名前</div><div>Kenさん（石川 健さん。東京多摩民泊コミュニティのあいさつ文より）</div></div>
     <div class="row"><div class="k">拠点</div><div>町田市・鶴川の「みんなの古民家」。石川家の12代目にあたる世代（#69）</div></div>
@@ -265,7 +378,11 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
   </div>
   <div class="links">
     <a href="https://tamahomehost.com/" target="_blank" rel="noopener">ブログ（東京多摩民泊コミュニティ）</a>
-    <a href="https://x.com/ishi0915" target="_blank" rel="noopener">X @ishi0915（本人か要確認）</a>
+    <a href="https://x.com/ishi0915" target="_blank" rel="noopener">X @ishi0915</a>
+    <a href="https://www.facebook.com/ken.ishikawa.9" target="_blank" rel="noopener">Facebook（Ken Ishikawa）</a>
+    <a href="https://www.instagram.com/minna_no_kominka2/" target="_blank" rel="noopener">Instagram（みんなの古民家）</a>
+    <a href="https://www.facebook.com/JapaneseTraditionalHouse/" target="_blank" rel="noopener">Facebook（みんなの古民家）</a>
+    <a href="https://morinooto.jp/2025/04/15/minnanokominka/" target="_blank" rel="noopener">森ノオトの取材記事</a>
     <a href="https://www.minna-no-kominka.jp/" target="_blank" rel="noopener">みんなの古民家</a>
     <a href="https://minpaku-kojo.or.jp/" target="_blank" rel="noopener">民泊道場（民泊向上委員会）</a>
   </div>
@@ -285,7 +402,6 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
     <div class="box">
       <h3>収録前に確認しておくこと</h3>
       <ul>
-        <li><span class="tag">要確認</span>X @ishi0915 が本人のアカウントか（検索結果のタイトルからの推測）</li>
         <li><span class="tag">要確認</span>民泊道場の12月以降の日程（告知用）</li>
         <li><span class="tag">要確認</span>都の多摩規制の報道元と、条例案の中身がどこまで出ているか</li>
         <li><span class="tag">要確認</span>民泊の件数・収入など数字を番組で出してよいか</li>
@@ -325,7 +441,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
   </div>
 </section>
 
-<p class="foot">作成 2026-12-06 夜。出典はKenさんのブログ・団体サイト・民泊向上委員会・みんらじ過去回の読み物。写真はみんなの古民家の公式サイトより。</p>
+<p class="foot">作成 2026-12-06 夜。出典はKenさんのブログ・団体サイト・民泊向上委員会・みんらじ過去回の読み物。写真は各写真の下の「出典」から元ページへ。Kenさんの顔写真はご本人のプロフィール写真。</p>
 </div>
 </body>
 </html>
