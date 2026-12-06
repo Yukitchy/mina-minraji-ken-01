@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>みんらじ Kenさん回 ネタ帳</title>
+<meta name="description" content="12/7 町田・みんなの古民家での対面収録用。聞きたいこと・話題のタネ・前提知識。">
+<meta property="og:title" content="みんらじ Kenさん回 ネタ帳">
+<meta property="og:description" content="12/7 町田・みんなの古民家で対面収録。本題は多摩エリアの民泊規制。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yukitchy.github.io/mina-minraji-ken-01/">
+<meta property="og:image" content="https://yukitchy.github.io/mina-minraji-ken-01/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2314273c'/><circle cx='16' cy='16' r='6' fill='%23E0282F'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+:root{
+  --bg:#F4F5F9; --paper:#FFFFFF; --ink:#15161C; --sub:#5A5E6B; --line:#DFE1E8;
+  --navy:#14273c; --red:#E0282F; --red-ink:#B81B22; --red-soft:#FDE8E9;
+  --lantern-soft:#FFF3D6; --lantern-ink:#8A5A00; --blue:#1D6FE0; --blue-soft:#E6EFFD;
+  --f-display:"Dela Gothic One","Hiragino Sans","Yu Gothic",sans-serif;
+  --f-body:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.8 var(--f-body);word-break:keep-all;overflow-wrap:anywhere}
+img{display:block;max-width:100%}
+a{color:var(--blue)}
+a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:20px 16px 64px;display:flex;flex-direction:column;gap:44px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:center}
+.hero-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;border:1px solid var(--line)}
+.hero-photo figcaption{font-size:12px;color:var(--sub);margin-top:6px}
+.hero-side{display:flex;flex-direction:column;gap:14px}
+.lamp{display:inline-flex;align-items:center;gap:12px;background:var(--red);color:#fff;border-radius:10px;padding:12px 18px;align-self:flex-start;box-shadow:0 0 0 4px var(--red-soft)}
+.lamp b{font:700 12px/1 var(--f-mono);letter-spacing:.2em}
+.lamp span{font:700 28px/1 var(--f-mono);font-variant-numeric:tabular-nums}
+.dot{width:10px;height:10px;border-radius:50%;background:#fff}
+@media (prefers-reduced-motion:no-preference){.dot{animation:pulse 1.6s ease-in-out infinite}@keyframes pulse{50%{opacity:.25}}}
+.hero h1{margin:0;font:400 clamp(28px,4vw,42px)/1.15 var(--f-display);white-space:nowrap}
+.hero h1 em{font-style:normal;color:var(--red)}
+.who{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:8px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 12px 4px 4px;font-size:13px;font-weight:700}
+.chip img,.chip .ini{width:28px;height:28px;border-radius:50%;object-fit:cover}
+.chip .ini{display:grid;place-items:center;background:var(--navy);color:#fff;font:400 13px/1 var(--f-display)}
+.meta{font:500 12px/1.8 var(--f-mono);color:var(--sub)}
+.lead{margin:0;font-size:14px;border-left:3px solid var(--red);padding-left:12px}
+@media (max-width:820px){.hero{grid-template-columns:1fr}.hero-photo{order:2}}
+
+/* section heads */
+.sec{display:flex;flex-direction:column;gap:16px}
+.sec-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.sec-h h2{margin:0;font:400 clamp(22px,3.4vw,30px)/1.25 var(--f-display)}
+.sec-h .kicker{font:700 12px/1 var(--f-mono);letter-spacing:.16em;color:var(--red)}
+.sec-h p{margin:0;color:var(--sub);font-size:13px;flex-basis:100%}
+
+/* flow cards */
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
+.card{background:var(--paper);border:2px solid var(--navy);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card .band{display:flex;align-items:center;gap:10px;background:var(--navy);color:#fff;padding:9px 14px}
+.card .no{font:700 13px/1 var(--f-mono);background:var(--red);padding:5px 7px;border-radius:4px}
+.card .band b{font-size:14px;letter-spacing:.04em}
+.card .catch{margin:0;padding:12px 16px 0;font-size:17px;font-weight:900;line-height:1.5;text-wrap:balance}
+.card .pre{margin:8px 16px 0;padding:8px 10px;background:var(--lantern-soft);color:var(--lantern-ink);border-radius:6px;font-size:13px;line-height:1.65}
+.card ol{margin:10px 16px 14px;padding:0;list-style:none;border-top:1.5px solid var(--navy);counter-reset:q}
+.card li{padding:9px 0 9px 30px;border-bottom:1px dashed #c9d2dc;position:relative;font-size:14.5px;line-height:1.7;counter-increment:q}
+.card li::before{content:"Q" counter(q);position:absolute;left:0;top:11px;font:700 11px/1 var(--f-mono);color:var(--red-ink)}
+.card li:last-child{border-bottom:0}
+.follow{display:block;margin-top:3px;font-size:13px;color:var(--sub)}
+.card .src{margin:auto 16px 14px;font-size:12px;color:var(--sub)}
+.card .src a{font-weight:700}
+
+/* rows */
+.rows{background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.row{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,2fr);gap:12px;padding:11px 16px;border-top:1px solid var(--line);font-size:14px}
+.row:first-child{border-top:0}
+.row .k{font-weight:700}
+@media (max-width:560px){.row{grid-template-columns:1fr;gap:2px}}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:820px){.two{grid-template-columns:1fr}}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.box h3{margin:0 0 8px;font-size:16px}
+.box ul{margin:0;padding-left:1.1em;display:flex;flex-direction:column;gap:6px;font-size:14px}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{font-size:13px;font-weight:700;text-decoration:none;padding:8px 12px;border-radius:8px;background:var(--blue-soft);color:var(--blue)}
+.tag{font:700 11px/1 var(--f-body);padding:4px 7px;border-radius:4px;background:var(--red-soft);color:var(--red-ink);margin-right:4px;white-space:nowrap}
+
+/* data table */
+.tbl{overflow-x:auto;background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.tbl table{border-collapse:collapse;width:100%;min-width:520px;font-size:13.5px}
+.tbl th,.tbl td{padding:9px 12px;border-top:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tbl th:first-child,.tbl td:first-child{text-align:left}
+.tbl thead th{border-top:0;font-size:12px;color:var(--sub)}
+.tbl tr.hl td{background:var(--red-soft);font-weight:700}
+.note{font-size:12px;color:var(--sub);margin:0}
+
+/* timeline */
+.tl{list-style:none;margin:0;padding:0;background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.tl li{display:grid;grid-template-columns:7.5em 1fr;gap:12px;padding:10px 16px;border-top:1px solid var(--line);font-size:14px}
+.tl li:first-child{border-top:0}
+.tl time{font:700 12.5px/1.9 var(--f-mono);color:var(--sub)}
+.tl li.now time{color:var(--red-ink)}
+@media (max-width:560px){.tl li{grid-template-columns:1fr;gap:0}}
+
+.eps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:10px}
+.ep{display:block;background:var(--paper);border:1.5px solid var(--navy);border-radius:9px;padding:10px 12px;text-decoration:none;color:var(--ink);font-size:13.5px;line-height:1.55;box-shadow:3px 3px 0 #14273c22}
+.ep b{display:block;font:700 12px/1.4 var(--f-mono);color:var(--red-ink);margin-bottom:3px}
+.foot{font-size:12px;color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <figure class="hero-photo" style="margin:0">
+    <img src="img/kominka.jpg" alt="みんなの古民家の茅葺き屋根と紅葉">
+    <figcaption>収録場所「みんなの古民家」（町田市能ヶ谷・鶴川駅から徒歩15分）写真は公式サイトより</figcaption>
+  </figure>
+  <div class="hero-side">
+    <div class="lamp"><i class="dot"></i><b>ON AIR</b><span>12/7</span></div>
+    <h1>みんらじ <em>Kenさん回</em> ネタ帳</h1>
+    <div class="who">
+      <span class="chip"><span class="ini">K</span>Kenさん（ゲスト）</span>
+      <span class="chip"><img src="img/face_tetsuro.jpg" alt="">てつろー</span>
+      <span class="chip"><img src="img/face_yuuki.jpg" alt="">ユウキ</span>
+    </div>
+    <p class="lead">本題は<b>「多摩エリアに来る民泊規制」</b>。Kenさんが12/5にブログで書いたばかりの話を、当事者の目線で聞く回。Kenさんのみんらじ出演は今回で3回目です。</p>
+    <div class="meta">2026-12-07（月）対面収録・町田「みんなの古民家」<br>前回のKenさん回 #102/#103（2025年6月配信）から約1年半ぶり</div>
+  </div>
+</header>
+
+<section class="sec">
+  <div class="sec-h"><span class="kicker">FLOW</span><h2>収録の流れと質問案</h2>
+    <p>上から順に並べていますが、時間も順番も決めていません。話が転がったら、そちらを優先してください。黄色の帯は聞く前に頭に入れておく前提です。</p></div>
+  <div class="flow">
+
+    <article class="card">
+      <div class="band"><span class="no">01</span><b>再会と近況</b></div>
+      <p class="catch">3回目の出演。前回の「1年後の約束」から入る</p>
+      <p class="pre">#103の最後で、ブライアンの愛犬に武蔵御嶽神社のお札を贈った話をした。「効力を保つには1年に1回また来ないといけない」と締めていた。</p>
+      <ol>
+        <li>昨夜（12/6）も民泊道場のセミナーだったそうですね。どこで、どんな人が来ていましたか？</li>
+        <li>前回の収録（2025年6月）から1年半。古民家と民泊で、いちばん変わったことは何ですか？</li>
+        <li>ブライアンにお札を渡したあと、Airbnbとのつながりで何か続きはありましたか？</li>
+      </ol>
+      <p class="src">材料: <a href="https://bunko.yuukipodcast.com/minpaku/ep103/" target="_blank" rel="noopener">#103 読み物</a></p>
+    </article>
+
+    <article class="card">
+      <div class="band"><span class="no">02</span><b>民泊道場ってなに</b></div>
+      <p class="catch">リスナーが「自分も行けるのか」を判断できるように</p>
+      <p class="pre">提供はAirbnb Japan・一般社団法人民泊向上委員会（札幌）・スーパーホストアンバサダー。入門編1時間／修行編2日間、参加費無料。2026年5月の集中講座の初回は100名以上が参加（団体サイトの告知より）。</p>
+      <ol>
+        <li>民泊道場は誰が始めて、Kenさんはどんな役割で関わっていますか？<span class="follow">深掘り: スーパーホストアンバサダーとは何をする人か</span></li>
+        <li>参加者はどんな人が多いですか？ 物件を持っている人と、まだ何もない人の割合は？</li>
+        <li>入門編と修行編、それぞれ終わったときに何ができるようになっていますか？</li>
+        <li>セミナーで毎回のように出る質問はありますか？</li>
+        <li>次の開催予定と、申し込み方法を教えてください。<span class="follow">12月以降の日程はこちらで確認できていない。番組の最後で告知をお願いする</span></li>
+      </ol>
+      <p class="src">材料: <a href="https://tamahomehost.com/2026/06/19/%e3%80%90%e6%b0%91%e6%b3%8a%e9%81%93%e5%a0%b4%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e8%ac%9b%e5%ba%a7%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85%e3%80%91/" target="_blank" rel="noopener">団体サイトの告知</a> ／ <a href="https://minpaku-kojo.or.jp/" target="_blank" rel="noopener">民泊向上委員会</a></p>
+    </article>
+
+    <article class="card">
+      <div class="band"><span class="no">03</span><b>本題・多摩の規制</b></div>
+      <p class="catch">23区の規制の波が多摩に来る。何が検討されているのか</p>
+      <p class="pre">2026年12月、東京都が多摩地域・島しょ部を対象に新しい民泊条例を検討と報道。対象は都が届出を受けている市町村で、保健所設置市の八王子市・町田市は外れる。いまの多摩には23区のような営業日数の上乗せ条例がない。</p>
+      <ol>
+        <li>このニュースを最初に知ったとき、どう感じましたか？</li>
+        <li>町田は対象から外れていますが、Kenさんの足元にも影響はありそうですか？<span class="follow">深掘り: 町田市・八王子市が独自に動く可能性</span></li>
+        <li>ブログでは「近隣トラブル対策には賛成、一律の営業日数制限には慎重であるべき」と書いていました。線引きはどこにありますか？</li>
+        <li>23区との違いとして「家主居住型が約4軒に1軒」を挙げています。同居型が多いと、何が違ってきますか？</li>
+        <li>多摩にはホテルがない駅も多い、という話。実際にどんなゲストが泊まりに来ていますか？</li>
+        <li>条例の中身が決まるまでの間に、多摩のホストがやっておくべきことは？</li>
+      </ol>
+      <p class="src">材料: <a href="https://tamahomehost.com/2026/12/05/%e6%9d%b1%e4%ba%ac%e9%83%bd%e3%81%8c%e5%a4%9a%e6%91%a9%e5%9c%b0%e5%9f%9f%e3%81%ae%e6%b0%91%e6%b3%8a%e8%a6%8f%e5%88%b6%e3%82%92%e6%a4%9c%e8%a8%8e%e3%81%b8%e3%80%822019%e3%80%9c2026%e5%b9%b4%e3%81%ae/" target="_blank" rel="noopener">Kenさんのブログ（12/5）</a>・下の数字表</p>
+    </article>
+
+    <article class="card">
+      <div class="band"><span class="no">04</span><b>23区から多摩へ</b></div>
+      <p class="catch">みんらじで追ってきた規制の流れとつなぐ</p>
+      <p class="pre">2026年は墨田・葛飾（4月）、渋谷・江戸川（7月）、台東・豊島（10〜12月）と23区で規制強化が集中して施行された。新宿区は住宅地で原則禁止の方針。てつろーは今日（12/6）北区で民泊セミナーを開き、Airbnbコミュニティに投稿してKenさんの意見を求めている。</p>
+      <ol>
+        <li>ブログの「23区で行き場をなくした事業者が多摩や隣の県に来た」という見立て。現場で実感はありますか？</li>
+        <li>（てつろーから）北区のセミナーで出た質問や空気感を共有して、Kenさんの見方を聞く</li>
+        <li>京都の常駐義務化（#150）のように、既存の物件にもさかのぼって適用される規制が多摩にも来ると思いますか？</li>
+        <li>規制が始まる前に駆け込みで申請する動き（#148で話題）を、どう見ていますか？</li>
+      </ol>
+      <p class="src">関連回: #112・#116・#142・#148・#150（下に一覧）</p>
+    </article>
+
+    <article class="card">
+      <div class="band"><span class="no">05</span><b>ホストが行政と話す</b></div>
+      <p class="catch">東京都の「食事提供OK」を1年半かけて動かした人に聞く</p>
+      <p class="pre">#71で話していた件。同居型民泊での食事提供は国の通達でOKになっていたのに、東京都と町田の保健所は「ダメ」と回答。議員を通して要望書を出し、約1年半で都が通達を出した。今はOKの自治体が東京都・神奈川県・名古屋市・長崎市などに広がっている。</p>
+      <ol>
+        <li>あの経験から考えると、今回の多摩の条例に、ホストの声を届ける余地はありますか？</li>
+        <li>東京多摩民泊コミュニティ（旧・多摩おうちホストの会）として、何か動く予定はありますか？</li>
+        <li>行政と話すときに、個人のホストがやりがちな失敗は？</li>
+        <li>「民泊は社会インフラ」（#103）という見せ方は、規制の議論でも通じますか？</li>
+      </ol>
+      <p class="src">材料: <a href="https://bunko.yuukipodcast.com/minpaku/ep71/" target="_blank" rel="noopener">#71 読み物</a></p>
+    </article>
+
+    <article class="card">
+      <div class="band"><span class="no">06</span><b>古民家のいま</b></div>
+      <p class="catch">収録している場所そのものの話</p>
+      <p class="pre">明治初期の築約150年の茅葺き古民家。石川家が昭和52年まで暮らした母屋で、2014年からレンタルスペース。離れ「古民家ハナレ」をリノベして民泊（2024年3月）、2024年から会員制のシェアキッチン。マルシェや落語会も開いている。</p>
+      <ol>
+        <li>いま座っているこの部屋は、ふだん何に使われていますか？（音で伝わる描写をお願いする）</li>
+        <li>ハナレの民泊を始めて、母屋の使われ方は変わりましたか？</li>
+        <li>シェアキッチンを始めた理由と、どんな人が使っていますか？</li>
+        <li>茅葺き屋根の維持（葺き替えは最低1000万円・20〜30年に1回 #69）は、民泊の収入でまかなえる話になってきましたか？</li>
+      </ol>
+      <p class="src">材料: <a href="https://www.minna-no-kominka.jp/" target="_blank" rel="noopener">みんなの古民家</a> ／ <a href="https://morinooto.jp/2025/04/15/minnanokominka/" target="_blank" rel="noopener">森ノオトの記事</a></p>
+    </article>
+
+    <article class="card">
+      <div class="band"><span class="no">07</span><b>締め</b></div>
+      <p class="catch">これから民泊を始めたい人へ</p>
+      <ol>
+        <li>規制が強まる中で、いまから民泊を始めたい人に、Kenさんなら何を勧めますか？</li>
+        <li>多摩で始めるなら、どこから手をつけるといいですか？</li>
+        <li>民泊道場・コミュニティ・古民家の告知をどうぞ</li>
+      </ol>
+    </article>
+
+  </div>
+</section>
+
+<section class="sec">
+  <div class="sec-h"><span class="kicker">DATA</span><h2>Kenさんのブログに載っていた数字</h2>
+    <p>本題のときの前提。観光庁の届出住宅数をKenさんが集計したもの（ブログの表から抜粋）。</p></div>
+  <div class="tbl"><table>
+    <thead><tr><th>エリア</th><th>2019年</th><th>2023年</th><th>2026年</th><th>伸び</th><th>不在型の割合</th></tr></thead>
+    <tbody>
+      <tr><td>東京23区</td><td>5,745</td><td>8,321</td><td>17,213</td><td>約3.00倍</td><td>92.1%</td></tr>
+      <tr class="hl"><td>東京都（23区以外）</td><td>217</td><td>308</td><td>601</td><td>約2.77倍</td><td>75.5%</td></tr>
+      <tr><td>横浜市</td><td>149</td><td>175</td><td>349</td><td>約2.34倍</td><td>73.6%</td></tr>
+      <tr><td>川崎市</td><td>70</td><td>53</td><td>113</td><td>約1.61倍</td><td>80.5%</td></tr>
+      <tr><td>埼玉県</td><td>207</td><td>351</td><td>618</td><td>約2.99倍</td><td>75.9%</td></tr>
+      <tr><td>千葉県</td><td>476</td><td>839</td><td>1,508</td><td>約3.17倍</td><td>76.6%</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">23区以外で八王子・町田を除いた都知事届出分は 176件→532件（約3.02倍）。2026年は9月15日時点。</p>
+</section>
+
+<section class="sec">
+  <div class="sec-h"><span class="kicker">PROFILE</span><h2>Kenさんについて分かっていること</h2></div>
+  <div class="rows">
+    <div class="row"><div class="k">名前</div><div>Kenさん（石川 健さん。東京多摩民泊コミュニティのあいさつ文より）</div></div>
+    <div class="row"><div class="k">拠点</div><div>町田市・鶴川の「みんなの古民家」。石川家の12代目にあたる世代（#69）</div></div>
+    <div class="row"><div class="k">民泊歴</div><div>2014年からAirbnbホスト。てつろーより1年先輩。2人の出会いは2016年、ロサンゼルスのAirbnbホスト向けイベント</div></div>
+    <div class="row"><div class="k">運営</div><div>#70の時点で民泊5件・シェアハウス3件・一般賃貸・古民家2軒（町田と海老名）。物件ごとにチームで回している</div></div>
+    <div class="row"><div class="k">役割</div><div>東京多摩民泊コミュニティ代表（2020年1月発足、2021年8月に改称）／Airbnbスーパーホストアンバサダー／民泊道場の講師</div></div>
+    <div class="row"><div class="k">ユウキとの縁</div><div>コロナの頃、ユウキがアドレスホッパーをしていたときに古民家の部屋を紹介してもらったのが始まり。2025年6月のAirbnb CEO来日の会では、2人とも全国10人のホストに選ばれた</div></div>
+  </div>
+  <div class="links">
+    <a href="https://tamahomehost.com/" target="_blank" rel="noopener">ブログ（東京多摩民泊コミュニティ）</a>
+    <a href="https://x.com/ishi0915" target="_blank" rel="noopener">X @ishi0915（本人か要確認）</a>
+    <a href="https://www.minna-no-kominka.jp/" target="_blank" rel="noopener">みんなの古民家</a>
+    <a href="https://minpaku-kojo.or.jp/" target="_blank" rel="noopener">民泊道場（民泊向上委員会）</a>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="two">
+    <div class="box">
+      <h3>狙いどころ（ユウキ・てつろー用）</h3>
+      <ul>
+        <li>この回の芯は「規制を嘆く回」ではなく<b>「多摩の現場から、どんなルールなら一緒にやれるかを話す回」</b>。Kenさんのブログも賛成と慎重の両方を書いている</li>
+        <li>#71の「1年半かけて東京都を動かした話」が、今回の規制の話にそのままつながる。05のカードで必ず拾う</li>
+        <li>てつろーの北区セミナー（今日）の話は04で出すと、23区と多摩の両方の現場がそろう</li>
+        <li>対面で古民家にいるので、06で部屋の音や景色を言葉にしてもらうとラジオ映えする</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>収録前に確認しておくこと</h3>
+      <ul>
+        <li><span class="tag">要確認</span>X @ishi0915 が本人のアカウントか（検索結果のタイトルからの推測）</li>
+        <li><span class="tag">要確認</span>民泊道場の12月以降の日程（告知用）</li>
+        <li><span class="tag">要確認</span>都の多摩規制の報道元と、条例案の中身がどこまで出ているか</li>
+        <li><span class="tag">要確認</span>民泊の件数・収入など数字を番組で出してよいか</li>
+        <li><span class="tag">要確認</span>てつろーの北区セミナーのAirbnbコミュニティ投稿のURL（このボードに貼る）</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="sec-h"><span class="kicker">TIMELINE</span><h2>経過</h2></div>
+  <ol class="tl">
+    <li><time>2014</time><div>Kenさん、Airbnbホストを始める。古民家のレンタルスペースも開業</div></li>
+    <li><time>2016</time><div>ロサンゼルスのAirbnbイベントでてつろーと出会う</div></li>
+    <li><time>2024-09</time><div>みんらじ初登場 #69〜#71（古民家・並行運用・東京都の食事提供の通達）</div></li>
+    <li><time>2025-06</time><div>#102・#103 Airbnb CEO来日の会の話（同じく古民家で収録）</div></li>
+    <li><time>2026-05</time><div>民泊道場の集中講座の初回。100名以上が参加</div></li>
+    <li><time>2026-12-05</time><div>ブログ「東京都が多摩地域の民泊規制を検討へ」を公開</div></li>
+    <li><time>2026-12-06</time><div>夜にKenさんは民泊道場のセミナー。同じ日にてつろーが北区で民泊セミナー</div></li>
+    <li class="now"><time>2026-12-07</time><div><b>収録</b>（町田・みんなの古民家）</div></li>
+  </ol>
+</section>
+
+<section class="sec">
+  <div class="sec-h"><span class="kicker">BACK NUMBER</span><h2>つながる過去回</h2></div>
+  <div class="eps">
+    <a class="ep" href="https://bunko.yuukipodcast.com/minpaku/ep69/" target="_blank" rel="noopener"><b>#69 2024-09</b>築150年の古民家！民泊を始めたきっかけは？（Kenさん①）</a>
+    <a class="ep" href="https://bunko.yuukipodcast.com/minpaku/ep70/" target="_blank" rel="noopener"><b>#70 2024-10</b>民泊＆場所貸＆シェアハウス、並行運用で何が起こった？（Kenさん②）</a>
+    <a class="ep" href="https://bunko.yuukipodcast.com/minpaku/ep71/" target="_blank" rel="noopener"><b>#71 2024-10</b>Airbnbへの恩返し！民泊の地位向上を目指して（Kenさん③）</a>
+    <a class="ep" href="https://bunko.yuukipodcast.com/minpaku/ep102/" target="_blank" rel="noopener"><b>#102 2025-06</b>Airbnbの社長が来日！日本各地の代表ホストと会見した話（Kenさん①）</a>
+    <a class="ep" href="https://bunko.yuukipodcast.com/minpaku/ep103/" target="_blank" rel="noopener"><b>#103 2025-06</b>Airbnb.org／Akiyaプロジェクト／Airbnbサービス（Kenさん②）</a>
+    <a class="ep" href="https://bunko.yuukipodcast.com/minpaku/ep112/" target="_blank" rel="noopener"><b>#112 2025-09</b>ついに先生の物件も対象に？東京の民泊規制が続々強化！</a>
+    <a class="ep" href="https://bunko.yuukipodcast.com/minpaku/ep116/" target="_blank" rel="noopener"><b>#116 2025-10</b>てつろー先生交渉中！激化する民泊規制へどう対応すべき？</a>
+    <a class="ep" href="https://bunko.yuukipodcast.com/minpaku/ep142/" target="_blank" rel="noopener"><b>#142 2026-07</b>結局どうなの？強化される民泊規制を深掘り解説！</a>
+    <a class="ep" href="https://bunko.yuukipodcast.com/minpaku/ep148/" target="_blank" rel="noopener"><b>#148 2026-09</b>激化する東京民泊規制！今後の戦略と成功の鍵</a>
+    <a class="ep" href="https://bunko.yuukipodcast.com/minpaku/ep150/" target="_blank" rel="noopener"><b>#150 2026-09</b>京都民泊、常駐義務化の衝撃と今後の対策について</a>
+  </div>
+</section>
+
+<p class="foot">作成 2026-12-06 夜。出典はKenさんのブログ・団体サイト・民泊向上委員会・みんらじ過去回の読み物。写真はみんなの古民家の公式サイトより。</p>
+</div>
+</body>
+</html>
