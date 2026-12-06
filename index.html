@@ -29,7 +29,8 @@
   --f-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.8 var(--f-body);word-break:keep-all;overflow-wrap:anywhere}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.8 var(--f-body);line-break:strict;overflow-wrap:anywhere}
+h1,h2,.catch,.lead b{word-break:keep-all}
 img{display:block;max-width:100%}
 a{color:var(--blue)}
 a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
@@ -63,7 +64,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 .sec-h p{margin:0;color:var(--sub);font-size:13px;flex-basis:100%}
 
 /* flow cards */
-.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:16px;align-items:start}
 .card{background:var(--paper);border:2px solid var(--navy);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
 .card .band{display:flex;align-items:center;gap:10px;background:var(--navy);color:#fff;padding:9px 14px}
 .card .no{font:700 13px/1 var(--f-mono);background:var(--red);padding:5px 7px;border-radius:4px}
@@ -95,8 +96,8 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 
 /* data table */
 .tbl{overflow-x:auto;background:var(--paper);border:1px solid var(--line);border-radius:12px}
-.tbl table{border-collapse:collapse;width:100%;min-width:520px;font-size:13.5px}
-.tbl th,.tbl td{padding:9px 12px;border-top:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tbl table{border-collapse:collapse;width:100%;font-size:13px}
+.tbl th,.tbl td{padding:9px 8px;border-top:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .tbl th:first-child,.tbl td:first-child{text-align:left}
 .tbl thead th{border-top:0;font-size:12px;color:var(--sub)}
 .tbl tr.hl td{background:var(--red-soft);font-weight:700}
@@ -185,7 +186,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 
     <article class="card">
       <div class="band"><span class="no">04</span><b>23区から多摩へ</b></div>
-      <p class="catch">みんらじで追ってきた規制の流れとつなぐ</p>
+      <p class="catch">みんらじで追ってきた<wbr>規制の流れとつなぐ</p>
       <p class="pre">2026年は墨田・葛飾（4月）、渋谷・江戸川（7月）、台東・豊島（10〜12月）と23区で規制強化が集中して施行された。新宿区は住宅地で原則禁止の方針。てつろーは今日（12/6）北区で民泊セミナーを開き、Airbnbコミュニティに投稿してKenさんの意見を求めている。</p>
       <ol>
         <li>ブログの「23区で行き場をなくした事業者が多摩や隣の県に来た」という見立て。現場で実感はありますか？</li>
@@ -239,14 +240,14 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
   <div class="sec-h"><span class="kicker">DATA</span><h2>Kenさんのブログに載っていた数字</h2>
     <p>本題のときの前提。観光庁の届出住宅数をKenさんが集計したもの（ブログの表から抜粋）。</p></div>
   <div class="tbl"><table>
-    <thead><tr><th>エリア</th><th>2019年</th><th>2023年</th><th>2026年</th><th>伸び</th><th>不在型の割合</th></tr></thead>
+    <thead><tr><th>エリア</th><th>2019年</th><th>2026年</th><th>伸び</th><th>不在型</th></tr></thead>
     <tbody>
-      <tr><td>東京23区</td><td>5,745</td><td>8,321</td><td>17,213</td><td>約3.00倍</td><td>92.1%</td></tr>
-      <tr class="hl"><td>東京都（23区以外）</td><td>217</td><td>308</td><td>601</td><td>約2.77倍</td><td>75.5%</td></tr>
-      <tr><td>横浜市</td><td>149</td><td>175</td><td>349</td><td>約2.34倍</td><td>73.6%</td></tr>
-      <tr><td>川崎市</td><td>70</td><td>53</td><td>113</td><td>約1.61倍</td><td>80.5%</td></tr>
-      <tr><td>埼玉県</td><td>207</td><td>351</td><td>618</td><td>約2.99倍</td><td>75.9%</td></tr>
-      <tr><td>千葉県</td><td>476</td><td>839</td><td>1,508</td><td>約3.17倍</td><td>76.6%</td></tr>
+      <tr><td>東京23区</td><td>5,745</td><td>17,213</td><td>約3.00倍</td><td>92.1%</td></tr>
+      <tr class="hl"><td>東京都（23区以外）</td><td>217</td><td>601</td><td>約2.77倍</td><td>75.5%</td></tr>
+      <tr><td>横浜市</td><td>149</td><td>349</td><td>約2.34倍</td><td>73.6%</td></tr>
+      <tr><td>川崎市</td><td>70</td><td>113</td><td>約1.61倍</td><td>80.5%</td></tr>
+      <tr><td>埼玉県</td><td>207</td><td>618</td><td>約2.99倍</td><td>75.9%</td></tr>
+      <tr><td>千葉県</td><td>476</td><td>1,508</td><td>約3.17倍</td><td>76.6%</td></tr>
     </tbody>
   </table></div>
   <p class="note">23区以外で八王子・町田を除いた都知事届出分は 176件→532件（約3.02倍）。2026年は9月15日時点。</p>
